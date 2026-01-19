@@ -1,0 +1,76 @@
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+*.ap_
+output-metadata.json
+
+# Gradle files
+.gradle/
+build/
+local.properties
+
+# IntelliJ / Android Studio IDE files
+*.iml
+.idea/
+# Comment the following if you want to keep these files (but usually ignore)
+# .idea/workspace.xml
+# .idea/tasks.xml
+# .idea/gradle.xml
+# .idea/assetWizardSettings.xml
+# .idea/dictionaries/
+# .idea/libraries/
+# .idea/shelf/
+
+# Keystore files (sensitive!)
+*.jks
+*.keystore
+*.keystore.bak
+
+# Google Services (Firebase, etc.) - ¡IMPORTANTE! No subas esto a GitHub
+google-services.json
+# Si usas Firebase App Distribution o similares, también ignora:
+firebase.json
+
+# Crashlytics / Firebase generated
+crashlytics.properties
+crashlytics.mapping
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Navigation editor temp files
+.navigation/
+
+# ProGuard / R8 generated
+proguard/
+
+# Generated code
+*.class
+bin/
+gen/
+out/
+
+# Dex files
+*.dex
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.Spotlight-V100
+.Trashes
+
+# Kotlin compiler generated
+*.kt~
+
+# Other common
+.classpath
+.project
+.settings/
